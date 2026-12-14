@@ -16,7 +16,7 @@ def main():
     # 程序退出时自动关闭客户端
     with genai.Client(api_key=api_key) as client:
         # 在循环外创建会话，自动保留本次运行中的对话上下文
-        chat = client.chats.create(model="gemini-2.5-flash")
+        chat = client.chats.create(model="gemini-3.5-flash-lite")
         print("Gemini 对话已启动，输入 exit 退出。")
 
         while True:
