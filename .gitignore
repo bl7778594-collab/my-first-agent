@@ -1,1 +1,8 @@
 .env
+
+.reader_deps/
+reading_notes/
+__pycache__/
+urls.txt
+.venv/
+reader-transfer-*.zip
