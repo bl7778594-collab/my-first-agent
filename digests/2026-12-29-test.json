@@ -1,0 +1,88 @@
+{
+  "digest_date": "2026-12-29",
+  "generated_at": "2026-12-29T16:10:00+08:00",
+  "counts": {
+    "papers": 3,
+    "articles": 3
+  },
+  "items": [
+    {
+      "id": "arxiv-2507-05257",
+      "type": "paper",
+      "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2507.05257",
+      "pdf_url": "https://arxiv.org/pdf/2507.05257",
+      "published_date": "2026-06-28",
+      "tags": ["agents", "memory", "evaluation"],
+      "rationale": "直接切中 Agent 长期记忆评测盲区，适合检验导读对评测方法与局限性的拆解。",
+      "key_takeaway": "在增量多轮交互下评估 LLM Agent 的记忆机制，揭示现有方案在综合记忆能力上的短板。",
+      "read_status": "unread"
+    },
+    {
+      "id": "arxiv-2606-04874",
+      "type": "paper",
+      "title": "Agent Planning Benchmark: A Diagnostic Framework for Planning Capabilities in LLM Agents",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2606.04874",
+      "pdf_url": "https://arxiv.org/pdf/2606.04874",
+      "published_date": "2026-10-27",
+      "tags": ["agents", "planning", "benchmark"],
+      "rationale": "偏诊断性基准测试，可用来测 Agent 对指标翻译与实验设计的解释是否清楚。",
+      "key_takeaway": "构建诊断框架拆解 LLM Agent 的规划能力，帮助定位长链路任务中的失败模式。",
+      "read_status": "unread"
+    },
+    {
+      "id": "arxiv-2605-17537",
+      "type": "paper",
+      "title": "Self-supervised Hierarchical Visual Reasoning with World Model",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2605.17537",
+      "pdf_url": "https://arxiv.org/pdf/2605.17537",
+      "published_date": "2026-05-25",
+      "tags": ["world-models", "rl", "visual-reasoning"],
+      "rationale": "对齐你的 World Models 兴趣，同时顺便压测含符号/公式论文的 JSON 转义修复。",
+      "key_takeaway": "探索自监督分层视觉前瞻推理与 World Model 结合，提升动态环境下的样本与参数效率。",
+      "read_status": "unread"
+    },
+    {
+      "id": "a16z-notes-ai-apps-2026",
+      "type": "article",
+      "title": "Notes on AI Apps in 2026",
+      "source": "a16z",
+      "url": "https://a16z.com/notes-on-ai-apps-in-2026/",
+      "pdf_url": null,
+      "published_date": "2026-01-08",
+      "tags": ["ai-apps", "product", "monetization"],
+      "rationale": "观察应用层产品形态与创业机会，检验导读对非论文长文的论点拆解深度。",
+      "key_takeaway": "梳理 AI 应用生态的演进特征，对比工具形态差异与复合式 AI 应用的落地方向。",
+      "read_status": "unread"
+    },
+    {
+      "id": "a16z-enterprise-orchestration-2026",
+      "type": "article",
+      "title": "Big Ideas 2026: The Enterprise Orchestration Layer",
+      "source": "a16z",
+      "url": "https://a16z.com/podcast/big-ideas-2026-the-enterprise-orchestration-layer/",
+      "pdf_url": null,
+      "published_date": "2025-12-23",
+      "tags": ["enterprise-ai", "multi-agent", "orchestration"],
+      "rationale": "播客/长文形态，适合测抓取器在非标准网页结构下是否会漏正文或触发兜底。",
+      "key_takeaway": "探讨企业级 AI 从单点助手转向多 Agent 编排层的趋势与工作流交付逻辑。",
+      "read_status": "unread"
+    },
+    {
+      "id": "sequoia-2026-this-is-agi",
+      "type": "article",
+      "title": "2026: This is AGI",
+      "source": "Sequoia Capital",
+      "url": "https://sequoiacap.com/article/2026-this-is-agi",
+      "pdf_url": null,
+      "published_date": "2026-01-14",
+      "tags": ["agents", "inference-compute", "strategy"],
+      "rationale": "把预训练、推理算力与长程 Agent 串成商业叙事，适合对比你的研究与创业视角。",
+      "key_takeaway": "从投资与落地视角讨论长程自主 Agent 的能力门槛及其对软件与工作流的影响。",
+      "read_status": "unread"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "digest_date": "2026-12-29",
+  "generated_at": "2026-12-29T08:00:00+08:00",
+  "counts": {"papers": 3, "articles": 3},
+  "items": [
+    {
+      "id": "arxiv:1706.03762",
+      "type": "paper",
+      "title": "Attention Is All You Need",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "pdf_url": "https://arxiv.org/pdf/1706.03762",
+      "published_date": "2017-06-12",
+      "tags": ["Transformer", "注意力机制"],
+      "rationale": "从原始架构理解模型如何关联句子中相距很远的词。",
+      "key_takeaway": "Transformer 用注意力机制在不同位置之间传递信息。位置编码补充词序信息，多头注意力让模型从不同角度学习这些关联。",
+      "read_status": "skimmed"
+    },
+    {
+      "id": "arxiv:1810.04805",
+      "type": "paper",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/1810.04805",
+      "pdf_url": "https://arxiv.org/pdf/1810.04805",
+      "published_date": "2018-10-11",
+      "tags": ["BERT", "预训练"],
+      "rationale": "适合比较文本理解和逐词生成的训练目标。",
+      "key_takeaway": "BERT 在预训练时利用左右两侧的上下文预测被遮盖的词。微调时可以针对问答或分类任务添加输出层。",
+      "read_status": "unread"
+    },
+    {
+      "id": "arxiv:2005.11401",
+      "type": "paper",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "pdf_url": "https://arxiv.org/pdf/2005.11401",
+      "published_date": "2020-05-22",
+      "tags": ["RAG", "信息检索"],
+      "rationale": "为以后从阅读笔记中检索证据并生成回答打基础。",
+      "key_takeaway": "系统先从外部索引中取回相关段落，再结合输入生成答案。论文比较了整段生成共用证据与逐词选择证据两种方式。",
+      "read_status": "deep_read"
+    },
+    {
+      "id": "anthropic:building-effective-agents",
+      "type": "article",
+      "title": "Building effective agents",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "pdf_url": null,
+      "published_date": "2024-12-19",
+      "tags": ["Agent", "工作流"],
+      "rationale": "帮助判断阅读管道中哪些步骤适合交给模型决策。",
+      "key_takeaway": "固定流程适合步骤明确、结果容易验证的任务。需要根据中间反馈调整行动时，可以让模型选择下一步工具。",
+      "read_status": "deep_read"
+    },
+    {
+      "id": "anthropic:contextual-retrieval",
+      "type": "article",
+      "title": "Introducing Contextual Retrieval",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/engineering/contextual-retrieval",
+      "pdf_url": null,
+      "published_date": "2024-09-19",
+      "tags": ["RAG", "上下文"],
+      "rationale": "了解如何减少论文分段后丢失研究对象的问题。",
+      "key_takeaway": "索引前为每个片段补入它在原文中的背景说明。向量和关键词检索都可以利用这些说明来区分相似段落。",
+      "read_status": "unread"
+    },
+    {
+      "id": "anthropic:claude-think-tool",
+      "type": "article",
+      "title": "The “think” tool: Enabling Claude to stop and think in complex tool use situations",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/engineering/claude-think-tool",
+      "pdf_url": null,
+      "published_date": "2025-03-20",
+      "tags": ["Agent", "工具调用"],
+      "rationale": "可作为研究多步工具调用的补充案例。",
+      "key_takeaway": "文章介绍了让模型在工具调用之间重新检查约束的方法。是否值得增加这一步，需要结合任务难度、耗时和评测结果判断。",
+      "read_status": "skip"
+    }
+  ]
+}
